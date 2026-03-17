@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pth
+data/
+outputs/
+.DS_Store
+*.egg-info/
+checkpoints/
+logs/
+models/
+birdclef_multiregional_55species/birdclef_multiregional_55species.zip
